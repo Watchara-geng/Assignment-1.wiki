@@ -78,6 +78,3 @@
 
 27.  แสดง code ที่ได้เขียนไป
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/27.JPG)
-
-28.  Compile code ที่เขียนด้วยภาษาต่างๆ ในที่นี้เขียนด้วย python
-![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/28.JPG)
