@@ -37,16 +37,16 @@
 13. จะขึ้นหน้าต่าง จากนั้นให้เลือก Install suggested plugins
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/13.JPG)
 
-14. หา pass word จาก ไฟล์ที่ติดตั้งมา
+14. รอติดตั้ง                                                
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/14.JPG)
 
-15. รอติดตั้ง              
+15. สร้าง account                                                            
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/15.JPG)
 
-16. สร้าง account          
+16. สร้าง account สำเร็จสามารถเริ่มใช้งานได้                                                  
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/16.JPG)
 
-17. สร้าง account สำเร็จสามารถเริ่มใช้งานได้
+17. เลือก New item เพื่อเริ่มใช้งาน
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/17.JPG)
 
 18. ตั้งชื่อได้ตามต้องการ จากนั้นเลือก Freestyle project
