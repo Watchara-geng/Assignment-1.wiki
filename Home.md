@@ -95,8 +95,6 @@ Installed  จะแสดงดังภาพ แต่ถ้ายังจ�
 32. ผลลัพธ์ 
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/28.jpg)
               
-![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/32.JPG)
-
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/31.jpg)
 
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/29.jpg)
