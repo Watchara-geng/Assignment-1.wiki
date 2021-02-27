@@ -64,7 +64,7 @@
 22. วางลิ้ง Github สำหรับการ pull code
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/22.JPG)
 
-23. pull code สำเร็จ
+23. pull code สำเร็จ            
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/23.JPG)
 
 24. เช็คไฟล์ที่ทำการ pull มาได้จาก Workspace 
@@ -92,9 +92,11 @@ Installed  จะแสดงดังภาพ แต่ถ้ายังจ�
 31. ทดลองใช้งาน Robot framework โดยดึงไฟล์ ทดสอบจาก git hub
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/30.JPG)
 
-32. ผลลัพธ์ 
+32. ผลลัพธ์               
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/32.JPG)
+
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/31.JPG)
+
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/29.JPG)
 
 
