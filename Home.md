@@ -78,3 +78,25 @@
 
 27.  แสดง code ที่ได้เขียนไป
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/27.JPG)
+
+28. หากมี file python code ก็สามารถสั่งรันได้โดย
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/33.JPG)
+
+29. ผลลัพธ์จากการ run python file
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/32.JPG)
+
+30. การใช้งาน Robot framework จะต้องติดตั้ง Robot Framework plugin ก่อน โดยไปที่ Manage Jenkins ---> Manage Plugins ทำการค้นหาว่าได้ติดตั้งแล้วหรือยัง ถ้าติดตั้งแล้วใน
+Installed  จะแสดงดังภาพ แต่ถ้ายังจะต้องไปติดตั้งใน Available
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/34.JPG)
+
+31. ทดลองใช้งาน Robot framework โดยดึงไฟล์ ทดสอบจาก git hub
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/30.JPG)
+
+32. ผลลัพธ์ 
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/32.JPG)
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/31.JPG)
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/29.JPG)
+
+
+
+
