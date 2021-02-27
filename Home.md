@@ -90,14 +90,16 @@ Installed  จะแสดงดังภาพ แต่ถ้ายังจ�
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/34.JPG)
 
 31. ทดลองใช้งาน Robot framework โดยดึงไฟล์ ทดสอบจาก git hub
-![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/30.JPG)
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/30.jpg)
 
-32. ผลลัพธ์               
+32. ผลลัพธ์ 
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/28.jpg)
+              
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/32.JPG)
 
-![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/31.JPG)
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/31.jpg)
 
-![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/29.JPG)
+![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/29.jpg)
 
 
 
