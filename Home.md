@@ -13,7 +13,7 @@
 5. ทำการเลือก Path ที่ต้องการติดตั้ง
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/5.JPG)
 
-6. เลือกอันที่ 1                 
+6. เลือกอันที่ 1                          
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/6.JPG)
 
 7. ทำเลือก port และ Test ในที่ใช้ port 8080
@@ -22,10 +22,10 @@
 8. ทำเลือก path java ที่ได้ติดตั้งไปใน ขั้นตอนที่ 1
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/8.JPG)
 
-9. กด next
+9. กด next       
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/9.JPG)
 
-10. รอติดตั้ง
+10. รอติดตั้ง               
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/10.JPG)
 
 11. จะขึ้นต่างแบบนี้เมื่อทำการติดตั้งเสร็จ 
@@ -40,10 +40,10 @@
 14. หา pass word จาก ไฟล์ที่ติดตั้งมา
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/14.JPG)
 
-15. รอติดตั้ง
+15. รอติดตั้ง              
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/15.JPG)
 
-16. สร้าง account 
+16. สร้าง account          
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/16.JPG)
 
 17. สร้าง account สำเร็จสามารถเริ่มใช้งานได้
@@ -58,7 +58,7 @@
 20. เลือก Source Code Mangement
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/20.JPG)
 
-21. เลือก Git
+21. เลือก Git               
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/21.JPG)
 
 22. วางลิ้ง Github สำหรับการ pull code
