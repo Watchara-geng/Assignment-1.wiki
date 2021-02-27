@@ -13,7 +13,7 @@
 5. ทำการเลือก Path ที่ต้องการติดตั้ง
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/5.JPG)
 
-6. เลือกอันที่ 1
+6. เลือกอันที่ 1                 
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/6.JPG)
 
 7. ทำเลือก port และ Test ในที่ใช้ port 8080
