@@ -100,5 +100,5 @@ Installed  จะแสดงดังภาพ แต่ถ้ายังจ�
 ![](https://github.com/Watchara-geng/Assignment-1/blob/main/image_jenkins/29.jpg)
 
 
-
+***เนื่องจากเครื่องของผมมีปัญหาในการทดสอบคือไม่สามารถรันไฟล์ Robot ใน jenkins ได้ ผมจึงได้ยืมเครื่องของเพื่อนในการทดสอบ Robot Framework ครับ******
 
